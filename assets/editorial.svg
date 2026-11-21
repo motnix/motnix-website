@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="wall" x2="1" y2="1"><stop stop-color="#e6decc"/><stop offset="1" stop-color="#c8bca5"/></linearGradient>
+    <linearGradient id="coat" x2="1" y2=".4"><stop stop-color="#48212c"/><stop offset=".45" stop-color="#853e4b"/><stop offset="1" stop-color="#572633"/></linearGradient>
+    <linearGradient id="cream" x2=".9" y2=".3"><stop stop-color="#f8f0dc"/><stop offset=".6" stop-color="#e9ddc1"/><stop offset="1" stop-color="#b6a58c"/></linearGradient>
+    <linearGradient id="silk" x2="1" y2=".8"><stop stop-color="#f4dd7c"/><stop offset=".4" stop-color="#f9e9a6"/><stop offset=".7" stop-color="#ccac57"/><stop offset="1" stop-color="#f2d789"/></linearGradient>
+    <linearGradient id="metal"><stop stop-color="#776e5f"/><stop offset=".24" stop-color="#f6eddb"/><stop offset=".5" stop-color="#a39f91"/><stop offset=".75" stop-color="#f7f0e1"/><stop offset="1" stop-color="#736f65"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".085"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+  </defs>
+  <g filter="url(#grain)">
+    <path fill="url(#wall)" d="M0 0h800v1000H0z"/>
+    <path fill="#f7edd6" opacity=".48" d="M0 0h195L800 587v333L0 160z"/>
+    <path fill="#aa987b" opacity=".18" d="M0 765 800 642v358H0z"/>
+    <ellipse cx="451" cy="908" rx="275" ry="48" fill="#5b4839" opacity=".25" filter="url(#blur)"/>
+    <path d="m329 570-98 339m331-354 125 349" fill="none" stroke="#6f6454" stroke-width="19"/>
+    <path d="m329 568-98 339m331-354 125 349" fill="none" stroke="url(#metal)" stroke-width="14"/>
+    <path d="M275 553V237q0-51 53-51h249q51 0 51 51v322M277 380h349" fill="none" stroke="#7e776a" stroke-width="19"/>
+    <path d="M275 553V237q0-51 53-51h249q51 0 51 51v322M277 380h349" fill="none" stroke="url(#metal)" stroke-width="13"/>
+    <path d="m250 544 336-18 66 73-373 33z" fill="#39382e"/>
+    <path d="m279 632 373-33" fill="none" stroke="url(#metal)" stroke-width="13"/>
+    <!-- Softly folded trousers, draped across the chair. -->
+    <path d="M371 422q81-23 150 6l45 129-41 26 20 263q-30 26-86 10l-35-228-9 247q-45 28-91 0l8-298z" fill="url(#cream)"/>
+    <path d="m423 497 1 131m55-64 30 271M371 601l-15 249" fill="none" stroke="#a69980" stroke-width="3" opacity=".5"/>
+    <!-- An oversized jacket, with generous lapels and rounded sleeves. -->
+    <path d="m262 238 86-37 82 26 73 100-46 76-31-34 26 181q-80 50-193 7l-7-165-38 89-67-31 44-148q12-42 71-64" fill="url(#coat)"/>
+    <path d="m283 227 49 78-47 67 55 166-30-200 38-137" fill="#9b5360"/>
+    <path d="m348 201 41 35-26 67 31 31-54 204 14-229-22-4z" fill="#522532"/>
+    <path d="m198 416 29-88m42 69-3 122m144-169 20 166" fill="none" stroke="#361d27" stroke-width="4" opacity=".42"/>
+    <path d="m278 435 43 5m51 0 44-10" stroke="#bc7980" stroke-width="3" opacity=".6"/>
+    <g fill="#d7bd9a"><circle cx="347" cy="400" r="4"/><circle cx="344" cy="456" r="4"/><circle cx="341" cy="512" r="4"/></g>
+    <!-- Butter-yellow scarf: one fluid line of colour. -->
+    <path d="M498 183q47-13 75 21l-20 225q-5 56 43 88l60 36-36 63q-91-27-116-93-23-55-7-143l20-143z" fill="url(#silk)"/>
+    <path d="M539 207q-22 119-18 227t109 151" fill="none" stroke="#fff0b3" stroke-width="8" opacity=".6"/>
+    <path d="m622 602 14-18m-5 23 15-19m-6 23 15-20" stroke="#b49349" stroke-width="2"/>
+    <!-- A single loafer, in ink-black leather. -->
+    <path d="m166 821 56-20q32-6 48 20l37 52q19 24 64 36 20 7 17 26-3 18-41 21l-133-2q-46-2-58-28-10-24 10-105" fill="#282723"/>
+    <path d="m164 923 57 15 149-1q18-1 18-12l1 15q-8 19-43 20l-136-1q-41-5-49-20z" fill="#171916"/>
+    <path d="m176 830 48-13q26-1 34 21l-1 39-69 9z" fill="#44423a"/>
+    <path d="m183 865 74-10 13 22-78 13z" fill="#1c201c"/>
+    <path d="m287 898 62 20" stroke="#737064" stroke-width="3" opacity=".6"/>
+  </g>
+</svg>
