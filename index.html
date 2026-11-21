@@ -42,9 +42,15 @@
 
       <footer>
         <span>Personal style. A little more personal.</span>
+        <span class="footer-links"><a href="./privacy.html">Privacy</a><button type="button" data-cookie-settings>Cookie settings</button></span>
         <span>motnix © <span id="year">2026</span></span>
       </footer>
     </div>
+    <section class="consent" aria-label="Analytics preferences" hidden>
+      <p>May we use analytics cookies to understand visits to motnix? Optional, and off until you accept. <a href="./privacy.html">Privacy notice</a></p>
+      <div class="consent-actions"><button type="button" data-consent="denied">Reject analytics</button><button type="button" data-consent="granted">Accept analytics</button></div>
+    </section>
+    <script src="./analytics.js" defer></script>
     <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
   </body>
 </html>

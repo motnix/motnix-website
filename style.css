@@ -35,6 +35,19 @@ h1 em { font-weight: 400; color: var(--accent); }
 .image-mark { position: absolute; bottom: 16px; right: 25px; font-family: Georgia, serif; font-size: 65px; letter-spacing: -.09em; color: #f9f3df; }
 figcaption { display: flex; justify-content: space-between; gap: 16px; padding-top: 13px; font-size: 10px; color: var(--muted); }
 footer { border-top: 1px solid #292a2426; display: flex; justify-content: space-between; gap: 20px; padding: 24px 0; font-size: 10px; color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 14px; }
+footer a, footer button { color: inherit; font: inherit; }
+footer button { border: 0; padding: 0; background: none; text-decoration: underline; cursor: pointer; }
+.consent { position: fixed; bottom: 20px; left: 20px; right: 20px; max-width: 650px; margin: auto; background: var(--paper); border: 1px solid #b8afa0; box-shadow: 0 8px 40px #292a2426; padding: 20px; z-index: 10; }
+.consent[hidden] { display: none; }
+.consent p { font-size: 13px; line-height: 1.6; margin: 0 0 16px; }
+.consent a, .privacy a { color: var(--accent); }
+.consent-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.consent-actions button { background: var(--paper); border: 1px solid var(--accent); color: var(--accent); padding: 10px 16px; font: inherit; font-size: 12px; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.privacy { max-width: 700px; padding: 56px 0; line-height: 1.8; }
+.privacy h1 { font-size: 54px; }
+.privacy h2 { font-family: Georgia, serif; font-weight: 400; margin-top: 30px; }
 
 @media (min-width: 1500px) {
   .hero { gap: 9%; }

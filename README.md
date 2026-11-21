@@ -1,6 +1,8 @@
 # motnix — website v0
 
-A standalone static landing page. No dependencies, build step, cookies, analytics, or data collection. The fashion illustration is an original local SVG.
+A standalone static landing page. No dependencies or build step. The fashion illustration is an original local SVG.
+
+Google Analytics 4 (`G-H2268HL7RN`) loads only after explicit consent. Visitors can reject or withdraw through Cookie settings. The preference is stored locally for up to six months. See `privacy.html` for the public notice. Review Google Analytics property settings (retention, enhanced measurement, and advertising features) separately; website code does not control all account settings.
 
 ## Local preview
 
